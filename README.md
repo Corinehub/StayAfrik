@@ -1,47 +1,147 @@
 
-# StayAfrik 🌍
+# 🌍 StayAfrik – Plateforme de recherche et de réservation de logements
 
-## Présentation du projet
+**StayAfrik : faciliter l'accès au logement en Afrique. 🇨🇲**
 
-StayAfrik est une plateforme numérique dédiée à la recherche et à la réservation de logements en Afrique.
+## 📌 Présentation du projet
 
-Elle vise à faciliter la mise en relation entre les personnes à la recherche d'un hébergement et les propriétaires proposant des logements.
+StayAfrik est une plateforme web de recherche et de réservation de logements chez l'habitant, développée dans le but de moderniser et de structurer le marché local de l'hébergement à Douala, au Cameroun.
 
-## Problématique
+Elle met en relation les voyageurs, les touristes, les professionnels et la diaspora camerounaise avec des propriétaires proposant des logements.
 
-La recherche d'un logement peut être difficile en raison du manque de centralisation des offres et des difficultés d'accès aux informations.
+La plateforme vise à simplifier la recherche d'hébergement, à améliorer la confiance entre les utilisateurs et à faciliter les réservations à distance.
 
-StayAfrik ambitionne de proposer une solution numérique simple et accessible.
+## 🎯 Objectifs du projet
 
-## Objectifs
+- Digitaliser le marché local de l'hébergement.
+- Faciliter l'accès aux offres de logements.
+- Simplifier les recherches et les réservations.
+- Renforcer la confiance et la sécurité des utilisateurs.
+- Mettre en relation les voyageurs et les propriétaires.
+- Proposer des solutions de paiement adaptées au contexte local.
 
-- Faciliter la recherche de logements.
-- Centraliser les annonces immobilières.
-- Améliorer l'expérience des utilisateurs.
-- Simplifier les démarches de réservation.
+## ✨ Fonctionnalités principales
 
-## Fonctionnalités
+### 👤 Espace voyageurs
+- Recherche de logements selon la localisation, le prix et le type de bien.
+- Consultation des annonces et des détails des logements.
+- Consultation des disponibilités.
+- Réservation de logements.
+- Paiement en ligne.
+- Consultation des avis et évaluations.
+- Communication avec les propriétaires.
 
-À compléter selon les fonctionnalités réellement développées.
+### 🏠 Espace propriétaires
+- Création et gestion des annonces.
+- Ajout de photos des logements.
+- Gestion des disponibilités.
+- Suivi des réservations.
+- Communication avec les voyageurs.
 
-## Technologies utilisées
+### ⚙️ Administration
+- Gestion des utilisateurs.
+- Gestion des annonces.
+- Suivi des réservations.
+- Consultation des indicateurs de performance.
+- Suivi de l'activité de la plateforme.
 
-À compléter selon les technologies du projet.
+## 🛠️ Technologies utilisées
 
-## Installation
+### Front-end
+- Next.js 14
+- React 18
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
 
-À compléter avec les instructions d'installation et de configuration.
+### Back-end
+- Python
+- Django 5
+- Django REST Framework
+- Django Channels
+- Celery
+- Redis
 
-## Captures d'écran
+### Base de données
+- PostgreSQL
+- Supabase
 
-À compléter avec les captures de l'application.
+### Authentification et sécurité
+- JWT
+- SimpleJWT
 
-## Perspectives
+### Paiement et services externes
+- Stripe
+- MTN Mobile Money
+- Orange Money
+- Cloudinary
 
-- Amélioration de l'expérience utilisateur.
-- Ajout de nouvelles fonctionnalités.
-- Optimisation des performances.
+### Tests et déploiement
+- pytest-django
+- GitHub Actions
+- Vercel
+- Railway / Render
 
-## Auteur
+> Remarque : cette liste correspond à l'architecture technique décrite dans le mémoire. Les technologies effectivement intégrées dans le code source sont à confirmer.
 
-Ruth Corine BAKAM
+## 🏗️ Architecture du projet
+
+StayAfrik repose sur une architecture client-serveur séparant l'interface utilisateur de la logique métier.
+
+- Front-end : Next.js et React.
+- Back-end : Django REST Framework.
+- Base de données : PostgreSQL.
+- Authentification : JWT.
+- Stockage des médias : Cloudinary.
+- Paiements : Stripe et solutions Mobile Money.
+
+## 📸 Captures d'écran de l'application
+
+Cette section présente les principales interfaces de la plateforme.
+
+### Page d'accueil
+![Page d'accueil](screenshots/homepage.png)
+
+### Résultats de recherche
+![Résultats de recherche](screenshots/search-results.png)
+
+### Détails d'un logement
+![Détails du logement](screenshots/accommodation-details.png)
+
+### Réservation
+![Interface de réservation](screenshots/booking.png)
+
+### Tableau de bord
+![Tableau de bord](screenshots/admin-dashboard.png)
+
+## 🔐 Sécurité
+
+Le projet prend en compte plusieurs aspects liés à la sécurité :
+
+- Authentification basée sur JWT.
+- Gestion des rôles et des autorisations.
+- Protection des informations sensibles.
+- Sécurisation des paiements.
+- Communication sécurisée via HTTPS.
+
+## 🚀 Perspectives d'évolution
+
+- Extension de la plateforme à d'autres villes du Cameroun, notamment Yaoundé et Kribi.
+- Amélioration du support multilingue (français et anglais).
+- Développement d'une application mobile.
+- Enrichissement des fonctionnalités de gestion des propriétaires.
+- Amélioration des performances et de la capacité de montée en charge.
+
+## 👩‍💻 Auteur
+
+**Ruth Corine BAKAM**
+
+Étudiante en ingénierie informatique – Génie logiciel.
+
+Compétences : développement web, conception d'applications, gestion de bases de données et développement logiciel.
+
+GitHub : [Corinehub](https://github.com/Corinehub)
+
+---
+
+*StayAfrik – Connecter les voyageurs à des solutions d'hébergement locales et accessibles en Afrique.*
